@@ -35,10 +35,10 @@ int main()
     }
     else if (decision == 'n' || decision == 'N')
     {
-        int mixSize = sizeof(mix) - 1;
+        int alphaSize = sizeof(alpha) - 1;
         for (int i = 0; i < passLen; i++)
         {
-            printf("%c", alpha[rand() % mixSize]);
+            printf("%c", alpha[rand() % alphaSize]);
         }
     }
     else
